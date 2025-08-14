@@ -1,0 +1,47 @@
+{
+  "name": "pakistan-investment-analytics",
+  "version": "1.0.0",
+  "description": "Investment Analytics Platform for Pakistan - MERN Stack",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "server": "nodemon server.js",
+    "client": "npm start --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "npm run build --prefix client",
+    "install-client": "npm install --prefix client",
+    "setup-db": "node scripts/setupDatabase.js setup",
+    "clean-db": "node scripts/setupDatabase.js clean",
+    "init-db": "node scripts/initDatabase.js",
+    "setup": "npm install && npm run install-client && npm run setup-db"
+  },
+  "keywords": [
+    "investment",
+    "analytics",
+    "pakistan",
+    "psx",
+    "mern"
+  ],
+  "author": "Investment Analytics Team",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.5.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.10.0",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.5.0",
+    "multer": "^2.0.2",
+    "node-cron": "^3.0.3",
+    "recharts": "^3.1.2",
+    "validator": "^13.11.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "nodemon": "^3.0.1"
+  }
+}
